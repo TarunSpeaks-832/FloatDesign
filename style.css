@@ -1,0 +1,30 @@
+body{
+    height: auto;
+    width: auto;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+.box{   
+    height: 400px;
+    width: 400px;
+    border-radius: 1px;
+    padding-top: 150px;
+    padding-left: 560px;
+
+}
+
+.grid{
+    height: 100px;
+    width: 100px;
+    float: left;
+}
+
+.ltgrenn{
+    background-color: rgb(2, 106, 2);
+}
+
+.drgrenn{
+    background-color: rgb(118, 252, 118);
+}
